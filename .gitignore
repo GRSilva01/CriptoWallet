@@ -1,0 +1,12 @@
+# Arquivos de cache do Python
+__pycache__/
+
+# Arquivo de configuração com senhas. NÃO SUBIR!
+database/db_config.py
+
+# Certificado de segurança. NÃO SUBIR!
+ca.pem
+
+# Arquivos de ambiente virtual (se você usar)
+.venv/
+venv/

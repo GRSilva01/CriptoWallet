@@ -1,0 +1,13 @@
+# /database/db_config.py.example
+
+# --- PREENCHA COM AS CREDENCIAIS DO SEU BANCO DE DADOS AIVEN ---
+DB_CONFIG = {
+    'host': 'SEU_HOST_AQUI',
+    'user': 'avnadmin',
+    'password': 'SUA_SENHA_AQUI',
+    'database': 'defaultdb',
+    'port': 12345, # SEU_PORT_AQUI
+
+    # Garanta que o arquivo 'ca.pem' está na pasta raiz do projeto
+    'ssl_ca': 'ca.pem' 
+}
